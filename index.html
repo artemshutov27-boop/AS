@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Квиз: Насколько хорошо ты знаешь Сарапул?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <!-- Стартовый экран -->
+        <div id="start-screen">
+            <h1>Знаешь ли ты Сарапул?</h1>
+            <p>Проверь свои знания об истории, архитектуре и известных людях нашего города!</p>
+            <button id="start-btn" class="btn">Начать квиз</button>
+        </div>
+
+        <!-- Экран с вопросом -->
+        <div id="quiz-screen" class="hide">
+            <div id="question-number">Вопрос 1 из 3</div>
+            <h2 id="question-text">Текст вопроса</h2>
+            <div id="answer-buttons" class="btn-grid"></div>
+            <p id="fact-text" class="fact hide"></p>
+            <button id="next-btn" class="btn hide">Следующий вопрос</button>
+        </div>
+
+        <!-- Экран результата -->
+        <div id="result-screen" class="hide">
+            <h2>Квиз завершён!</h2>
+            <p id="score-text">Ваш результат: 0 из 3</p>
+            <button id="restart-btn" class="btn">Пройти заново</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
